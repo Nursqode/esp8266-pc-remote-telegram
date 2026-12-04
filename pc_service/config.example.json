@@ -1,0 +1,7 @@
+{
+  "bot_token": "YOUR_TELEGRAM_BOT_TOKEN",
+  "chat_id": "YOUR_TELEGRAM_USER_ID",
+  "port": 8888,
+  "rustdesk_path": "C:\\Program Files\\RustDesk\\RustDesk.exe",
+  "chrome_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+}
